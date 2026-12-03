@@ -1,17 +1,22 @@
-# slot_machine_gilenko
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+Интерактивное Flutter-приложение «Слот-машина» с управлением состоянием через `StatefulWidget` и `setState()`, подсчётом баланса монет, поочерёдной асинхронной анимацией вращения барабанов и механикой джекпота.
 
-## Getting Started
+## Автор
+* **Выполнил:** Гиленко Анна
+* **Группа:** ИСП-241
 
-This project is a starting point for a Flutter application.
+## Что изучили
+* Изучили разницу между `StatelessWidget` и `StatefulWidget`, а также роль объекта `State` в хранении изменяемых данных и перерисовке UI через `setState()`.
+* Освоили регистрацию локальных изображений (`assets`) в `pubspec.yaml` и их отображение с помощью `Image.asset()`.
+* Научились выносить повторяющиеся элементы интерфейса в отдельные переиспользуемые `StatelessWidget` с обязательными параметрами (`required`).
+* Применили асинхронные операции (`Future.wait`, `Future.delayed`, проверка `mounted`) для реализации поочерёдной остановки барабанов и блокировки кнопок во время вращения.
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот финального приложения
+![Скриншот финального приложения](img/step4_Гиленко.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция по запуску
+1. Склонируйте репозиторий: `git clone https://github.com`
+2. Перейдите в папку проекта: `cd slot_machine_gilenko`
+3. Установите зависимости: `flutter pub get`
+4. Запустите приложение в браузере: `flutter run -d chrome`
